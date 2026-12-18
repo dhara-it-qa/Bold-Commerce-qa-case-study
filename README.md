@@ -6,6 +6,17 @@ This case study highlights my professional quality assurance
 experience at BOLD Commerce, focusing on e-commerce, retail,
 payment processing and financial transaction validation.
 
+## Professional QA Case Study Documentation
+
+| Documentation | Core Competencies |
+|---|---|
+| [Payment and Financial Testing](payment-testing.md) | Payment gateways, financial calculations, gift cards, subscriptions |
+| [E-commerce and Shopify Testing](ecommerce-testing.md) | Checkout, retail workflows, Shopify integration |
+| [Playwright Testing](playwright-testing.md) | UI automation, regression, assertions, locators |
+| [API and Integration Testing](api-testing.md) | REST API, JSON validation, backend integration |
+| [AI-Assisted QA Testing](ai-assisted-testing.md) | Generative AI, prompt engineering, test coverage |
+| [Testing Challenges](testing-challenges.md) | Root cause analysis, troubleshooting, defect investigation |
+
 ## Business Domain
 
 - E-commerce and Retail
